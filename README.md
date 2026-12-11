@@ -1,64 +1,70 @@
-# AI Virtual Mouse Using Hand Gestures
+# 🖱️ AI Virtual Mouse
 
-The "AI Virtual Mouse Using Hand Gestures" project is a machine learning-based application that allows users to control their computer mouse using hand gestures. The project uses computer vision techniques to recognize hand gestures and convert them into mouse movements. The application utilizes deep learning models to accurately predict hand movements and provides a user-friendly interface for users to interact with their computer.
+**Control your computer mouse using real-time hand gestures and computer vision.**
 
-The project is designed to work on any computer with a camera, making it easily accessible to anyone interested in exploring the capabilities of computer vision and machine learning. The code for the project is available on a Github repository, making it open-source and available for contributions from the community.
+### Technologies Used
 
-## Dependencies -
-Please install all the required dependencies.
+- Python
+- OpenCV
+- MediaPipe
+- NumPy
+- Autopy
 
-openCV - (For image processing and drawing).
+### Key Features
 
-mediapipe - (For Hand Tracking).
+- Hand tracking through webcam.
+- Gesture-based cursor movement.
+- Left-click and right-click gestures.
+- Real-time hand landmark detection.
+- Touch-free mouse interaction.
 
-autopy - (For controlling the mouse movement and click).
+### Installation
 
-numpy.
+**1. Clone the repository**
 
-## Installation
-To use this project, follow the steps below:
-
-1. Clone the repository:
-
-```
-git clone https://github.com/<USERNAME>/AI-Virtual-Mouse.git
-```
-
-2. Install the required dependencies using 'pip':
-
-```
-pip install -r requirements.txt
+```bash
+git clone <YOUR_REPOSITORY_URL>
 ```
 
-3. Run the main script:
+**2. Navigate to the project directory**
 
+```bash
+cd AI-Virtual-Mouse
 ```
-aivirtualmouseproject.py
+
+**3. Install dependencies**
+
+```bash
+pip install opencv-python mediapipe autopy numpy
 ```
 
-## How to Use
+**4. Run the application**
 
-To use the virtual mouse, make sure your computer has a camera and follow the steps below:
+```bash
+python aivirtualmouseproject.py
+```
 
-1. Run the main script using the steps above.
+### How to Use
 
-2. Place your hand in front of the camera with your palm facing down.
+1. Connect your webcam.
+2. Run the Python application.
+3. Place your hand in front of the webcam.
+4. Use hand gestures to control mouse movement.
+5. Perform the configured finger gestures for left-click and right-click.
+6. Close the application window to exit.
 
-3. Make a fist to activate the virtual mouse.
+### Applications
 
-4. Move your fingure to move the mouse pointer.
+- Touch-free computer interaction.
+- Human-computer interaction systems.
+- Computer vision experiments.
+- Hand gesture recognition applications.
+- Assistive interaction technology.
 
-5. Release your fist to click.
+### Future Plans
 
-6. Touch thumb and for fingure to right-click.
-
-7. Touch middle fingure and for fingure to left-click.
-
-To exit the application, stop the code running using code editor or directle close the GUI window.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a pull request or open an issue if you encounter any bugs or have any suggestions for improvement.
-
-## License
-This project is licensed under the MIT License - see the LICENSE file for details.
+- Introduce gesture-based scrolling.
+- Improve cursor movement accuracy.
+- Add customizable hand gestures.
+- Enhance real-time tracking performance.
+- Improve gesture recognition capabilities.
